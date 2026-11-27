@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f0e8">
+  <meta name="description" content="Uma vitrine digital conceitual para explorar os cardápios da Ruca Confeitaria e encontrar uma unidade em Maceió.">
+  <title>Ruca Confeitaria — uma pausa feita com cuidado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="announcement"><span>Ruca Confeitaria</span><span>Feita em Maceió, para aproveitar sem pressa</span><a href="#unidades">Encontre sua unidade <span aria-hidden="true">↗</span></a></div>
+  <header class="site-header">
+    <a class="wordmark" href="#topo" aria-label="Ruca Confeitaria, início"><span class="wordmark-main">RUCA</span><span class="wordmark-sub">CONFEITARIA</span></a>
+    <nav class="desktop-nav" aria-label="Navegação principal"><a href="#cardapio">Cardápio</a><a href="#historia">A Ruca</a><a href="#unidades">Unidades</a></nav>
+    <a class="header-cta" href="https://wa.me/558233132126?text=Oi%2C%20quero%20consultar%20o%20card%C3%A1pio%20e%20a%20disponibilidade%20da%20unidade." target="_blank" rel="noreferrer">Falar com a equipe <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="conteudo">
+    <section id="topo" class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Pâtisserie · Café · Maceió</p>
+        <h1 id="hero-title">Um instante<br><em>que vale a pausa.</em></h1>
+        <p class="hero-description">Croissants feitos com cuidado, doces para dividir e cafés para acompanhar o seu tempo. Descubra o que está no cardápio e escolha onde viver esse momento.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#cardapio">Explorar o cardápio <span aria-hidden="true">↓</span></a><a class="text-link" href="#unidades">Conhecer as unidades <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-note"><span class="note-mark">✳</span><span>Uma casa de família dedicada à confeitaria francesa em Maceió.</span></div>
+      </div>
+      <figure class="hero-image">
+        <img src="assets/ruca-croissant.webp" alt="Croissant dourado na vitrine da Ruca Confeitaria" fetchpriority="high">
+        <figcaption><span>Feito para ser descoberto</span><span>01 / Vitrine Ruca</span></figcaption>
+        <span class="image-stamp" aria-hidden="true">feito<br>com calma</span>
+      </figure>
+      <div class="hero-index" aria-hidden="true"><span>9°39′ S</span><i></i><span>35°42′ W</span></div>
+    </section>
+
+    <section class="intro-strip" aria-label="Sobre a experiência"><p>O melhor do cardápio fica ainda melhor quando você sabe por onde começar.</p><a href="#cardapio">Encontre seu próximo favorito <span aria-hidden="true">↘</span></a></section>
+
+    <section id="cardapio" class="menu-section" aria-labelledby="menu-title">
+      <div class="section-heading menu-heading">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> A vitrine de sabores</p><h2 id="menu-title">Escolha pelo<br><em>que dá vontade.</em></h2></div>
+        <p class="section-intro">Explore por categoria ou busque pelo nome. Os itens e valores vêm dos cardápios enviados pela equipe; confirme a disponibilidade e a unidade antes de sair.</p>
+      </div>
+      <div class="menu-tools">
+        <label class="unit-select-wrap" for="unit-select"><span class="tool-label">Ver cardápio de</span><span class="select-shell"><select id="unit-select" aria-label="Escolher unidade"><option value="new-time">New Time · Pajuçara</option><option value="ponta-verde">Ponta Verde</option><option value="parque">Parque Shopping</option><option value="pingo">Pingo da Ruca · Roda Maceió</option></select><span aria-hidden="true">⌄</span></span></label>
+        <label class="search-box"><span class="sr-only">Buscar item</span><span aria-hidden="true">⌕</span><input id="menu-search" type="search" placeholder="Buscar croissant, café, doce…" autocomplete="off"><kbd>/</kbd></label>
+      </div>
+      <div id="menu-scope-note" class="menu-scope-note" role="status" aria-live="polite"></div>
+      <div id="category-list" class="category-list" aria-label="Filtrar por categoria"></div>
+      <div id="menu-results-meta" class="menu-results-meta" aria-live="polite"></div>
+      <div id="menu-grid" class="menu-grid"></div>
+      <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">✳</span><p>Nenhum item encontrado com esse nome.</p><button class="text-link" id="reset-search" type="button">Limpar busca</button></div>
+      <aside class="allergy-note"><span class="allergy-icon" aria-hidden="true">i</span><p>Alérgicos: os produtos podem conter traços de trigo, ovos, crustáceos, oleaginosas e leite. Consulte a equipe sobre ingredientes e cuidados de preparo.</p><a href="https://wa.me/558233132126?text=Oi%2C%20gostaria%20de%20confirmar%20ingredientes%20e%20alerg%C3%AAnicos%20de%20um%20item." target="_blank" rel="noreferrer">Tirar uma dúvida <span aria-hidden="true">↗</span></a></aside>
+    </section>
+
+    <section class="photo-story" aria-label="Detalhes da Ruca Confeitaria">
+      <div class="story-copy"><p class="eyebrow"><span class="eyebrow-line"></span> Da vitrine à mesa</p><h2>Camadas, textura<br>e <em>tempo bom.</em></h2><p>A Ruca combina referências da confeitaria francesa com o jeito acolhedor de Maceió. Um lugar para um café rápido, uma conversa longa ou aquela escolha que pede mais um minuto olhando a vitrine.</p><a class="text-link" href="https://www.instagram.com/rucaconfeitaria/" target="_blank" rel="noreferrer">Acompanhar no Instagram <span aria-hidden="true">↗</span></a></div>
+      <figure class="story-photo story-photo-large"><img src="assets/ruca-entremet.webp" alt="Doce individual servido com café na Ruca Confeitaria" loading="lazy"><figcaption>Pequenos detalhes, grandes pausas.</figcaption></figure>
+      <figure class="story-photo story-photo-small"><img src="assets/ruca-quiche.webp" alt="Quiche servida em prato na Ruca Confeitaria" loading="lazy"><figcaption>Uma opção salgada para acompanhar o café.</figcaption></figure>
+    </section>
+
+    <section id="historia" class="story-band">
+      <div class="story-band-image"><img src="assets/ruca-parque-shopping.webp" alt="Ambiente da Ruca Confeitaria no Parque Shopping Maceió" loading="lazy"></div>
+      <div class="story-band-copy"><p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Uma história feita em família</p><h2>Tradição francesa.<br><em>Ritmo de Maceió.</em></h2><p>Com mais de uma década dedicada à confeitaria francesa, a Ruca leva para suas unidades croissants artesanais, entremets, doces e cafés — cada espaço com seu próprio jeito de receber.</p><a class="button button-light" href="#unidades">Escolher onde visitar <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section id="unidades" class="locations-section" aria-labelledby="locations-title">
+      <div class="section-heading locations-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> Ruca por Maceió</p><h2 id="locations-title">Perto de onde<br><em>o dia acontece.</em></h2></div><p class="section-intro">Escolha uma unidade para abrir a rota no mapa. Horários, cardápios e disponibilidade podem variar entre os espaços.</p></div>
+      <div class="location-grid">
+        <article class="location-card location-card-featured"><span class="location-number">01 / Ponta Verde</span><h3>Ruca Ponta Verde</h3><p>R. Machado Lemos, 88<br>Ponta Verde · Maceió — AL</p><div class="location-footer"><span>Unidade matriz</span><a href="https://www.google.com/maps/search/?api=1&query=Ruca+Confeitaria+R.+Machado+Lemos+88+Macei%C3%B3" target="_blank" rel="noreferrer" aria-label="Abrir rota para Ruca Ponta Verde no Google Maps">Abrir rota <span aria-hidden="true">↗</span></a></div></article>
+        <article class="location-card"><span class="location-number">02 / Pajuçara</span><h3>New Time</h3><p>Av. Dr. Antônio Gouveia, 23<br>Pajuçara · Maceió — AL</p><div class="location-footer"><span>Cardápio Cumbuca</span><a href="https://www.google.com/maps/search/?api=1&query=Ruca+New+Time+Av+Dr+Ant%C3%B4nio+Gouveia+23+Macei%C3%B3" target="_blank" rel="noreferrer" aria-label="Abrir rota para Ruca New Time no Google Maps">Abrir rota <span aria-hidden="true">↗</span></a></div></article>
+        <article class="location-card"><span class="location-number">03 / Cruz das Almas</span><h3>Parque Shopping</h3><p>Av. Comendador Gustavo Paiva, 5945<br>Cruz das Almas · Maceió — AL</p><div class="location-footer"><span>Piso 3 · Loja 3015</span><a href="https://www.google.com/maps/search/?api=1&query=Ruca+Confeitaria+Parque+Shopping+Macei%C3%B3" target="_blank" rel="noreferrer" aria-label="Abrir rota para Ruca Parque Shopping no Google Maps">Abrir rota <span aria-hidden="true">↗</span></a></div></article>
+        <article class="location-card location-card-dark"><span class="location-number">04 / Orla de Pajuçara</span><h3>Pingo da Ruca</h3><p>Av. Dr. Antônio Gouveia, 1<br>Roda Maceió · Maceió — AL</p><div class="location-footer"><span>Formato para levar</span><a href="https://www.google.com/maps/search/?api=1&query=Pingo+da+Ruca+Roda+Macei%C3%B3" target="_blank" rel="noreferrer" aria-label="Abrir rota para Pingo da Ruca no Google Maps">Abrir rota <span aria-hidden="true">↗</span></a></div></article>
+      </div>
+      <p class="locations-footnote">Endereços compilados de fontes públicas e sujeitos à confirmação da equipe antes da publicação definitiva.</p>
+    </section>
+
+    <section class="visit-cta"><div><p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> O próximo passo</p><h2>Deu vontade?<br><em>A mesa está logo ali.</em></h2></div><div class="visit-cta-action"><p>Consulte o menu e a disponibilidade da sua unidade diretamente com a equipe.</p><a class="button button-light" href="https://wa.me/558233132126?text=Oi%2C%20quero%20consultar%20o%20card%C3%A1pio%20e%20a%20disponibilidade%20da%20unidade." target="_blank" rel="noreferrer">Conversar pelo WhatsApp <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark wordmark-footer" href="#topo"><span class="wordmark-main">RUCA</span><span class="wordmark-sub">CONFEITARIA</span></a><p>Uma vitrine conceitual para explorar a Ruca.<br>Fotos e cardápios de referência; confirmar disponibilidade, preços, endereços e autorização antes do uso final.</p><div class="footer-links"><a href="https://www.instagram.com/rucaconfeitaria/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://linktr.ee/rucaconfeitaria" target="_blank" rel="noreferrer">Links oficiais ↗</a></div><span class="footer-bottom">Maceió · Alagoas <span>© RUCA CONFEITARIA</span><a href="#topo">Voltar ao início ↑</a></span></footer>
+
+  <nav class="mobile-dock" aria-label="Acesso rápido"><a href="#cardapio"><span aria-hidden="true">☷</span> Cardápio</a><a href="https://wa.me/558233132126?text=Oi%2C%20quero%20consultar%20o%20card%C3%A1pio%20e%20a%20disponibilidade%20da%20unidade." target="_blank" rel="noreferrer"><span aria-hidden="true">↗</span> WhatsApp</a></nav>
+</body>
+</html>
